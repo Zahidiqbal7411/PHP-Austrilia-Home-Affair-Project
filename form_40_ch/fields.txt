@@ -1,0 +1,3046 @@
+---
+FieldType: Text
+FieldName: ap.app no
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.name fam
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: ap.rel ap
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: adopted child
+FieldStateOption: grandchild
+FieldStateOption: natural child
+FieldStateOption: neph or niece
+FieldStateOption: other
+FieldStateOption: sibling
+FieldStateOption: step child
+---
+FieldType: Button
+FieldName: ap.adopt
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: after
+FieldStateOption: before
+FieldStateOption: not yet
+---
+FieldType: Button
+FieldName: ap.step
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: current
+FieldStateOption: former
+---
+FieldType: Button
+FieldName: ap.com dimia
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: ap. empl other dtls
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap. paid empl dtls
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: ap.ch crime
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch offence
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch acq
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch dep
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch left
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch exc
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch war
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch sec
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch debt
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch smugg
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.ch milit
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: ap.ch dtl
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: ap.help
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.help title
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: miss
+FieldStateOption: mr
+FieldStateOption: mrs
+FieldStateOption: ms
+---
+FieldType: Text
+FieldName: ap.help title other
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.help name fam
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.help name giv
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.help resi str
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.help resi sub
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.help resi cntry
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.help resi hap
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.help office cc
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: ap.help office ac
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: ap.help office pn
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: ap.help mob
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: ap.help mg reg
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.help pay
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: ap.com receive
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: ag exempt
+FieldStateOption: auth rec
+FieldStateOption: legal
+FieldStateOption: mg
+FieldStateOption: self
+---
+FieldType: Text
+FieldName: ap.email
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 60
+---
+FieldType: Text
+FieldName: ap.name giv
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.name fam
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.name giv
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.sex
+FieldFlags: 0
+FieldValue: female
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: female
+FieldStateOption: male
+FieldStateOption: other
+---
+FieldType: Text
+FieldName: sp.dob
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.birth town
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.birth cntry
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.cit stat
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: birth
+FieldStateOption: elig nz
+FieldStateOption: grant
+FieldStateOption: perm res
+---
+FieldType: Text
+FieldName: sp.cit doa
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.resi doa
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.citizen
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.nz resi
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust name 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust resi str 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust resi sub 1
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust resi cntry 1
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust resi hap 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust std 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: sp.cust sn 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: sp.cust pn 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust rel 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust legal 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust name 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust resi str 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust resi sub 2
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust resi cntry 2
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust resi hap 2
+FieldFlags: 8388608
+FieldValue: 33344
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cust std 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: sp.cust sn 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: sp.cust pn 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 25
+---
+FieldType: Text
+FieldName: sp.cust rel 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 50
+---
+FieldType: Text
+FieldName: sp.cust right 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 50
+---
+FieldType: Button
+FieldName: sp.custNo
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.resi str
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.resi sub
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.resi cntry
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.resi hap
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.corresp str
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.corresp sub
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.corresp cntry
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.corresp hap
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.office std
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: sp.office sn
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: sp.office pn
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.after std
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: sp.after sn
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: sp.after pn
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.marital mar
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.marital eng
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.marital def
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.marital sep
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.marital div
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.marital wid
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.marital never mar
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.emp stat
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: sp.unempl home
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.unempl seeking
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.unempl retired
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.unempl pension
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.unempl student
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.other
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: sp.paid emp
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: full time
+FieldStateOption: part time
+---
+FieldType: Text
+FieldName: sp.paid emp hours
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.emp 2 yrs
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.emp name 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.emp fr 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.emp to 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.emp ocp 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.emp name 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.emp fr 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.emp to 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.emp ocp 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.emp name 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.emp fr 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.emp to 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.emp ocp 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.emp name 4
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.emp fr 4
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.emp to 4
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.emp ocp 4
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.benefit
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.benefit dtl1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.benefit fr 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.benefit to 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.benefit dtl2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.benefit fr 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.benefit to 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.benefit dtl3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.benefit fr 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.benefit to 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Button
+FieldName: sp.other benefit
+FieldFlags: 0
+FieldValue: yes
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.other ben details
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.dependants
+FieldFlags: 0
+FieldValue: no
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name  2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 2
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name  3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 3
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name  4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 4
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 4
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 4
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name  5
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 5
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 5
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 5
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 5
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 5
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 6
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 6
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.dep reside 6
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name  7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 7
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 7
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 7
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name  8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 8
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 8
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 8
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name  9
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 9
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 9
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 9
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 9
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 9
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dep name 10
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep dob 10
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp. dep age 10
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dep sex 10
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.dep relship 10
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. dep reside 10
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: sp.spon under
+FieldFlags: 0
+FieldValue: no
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: sp.have you ever
+FieldFlags: 0
+FieldValue: Off
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: sp.have you ever charge
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.have you ever details
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 1
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr 1
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 2
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr 2
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 3
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr 3
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 4
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 4
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 4
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr 4
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 5
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 5
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 5
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr 5
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 6
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 6
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 6
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr 6
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 7
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 7
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 7
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr 7
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 8
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 8
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 8
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr8
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry live 9
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.cntry dt fr 9
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry dt to 9
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: sp.cntry addr9
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.nz cit
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: sp.par depend
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.par dep reside 1
+FieldFlags: 0
+FieldValue: no
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name  2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.par dep reside 2
+FieldFlags: 0
+FieldValue: yes
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name  3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex3
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.par dep reside 3
+FieldFlags: 0
+FieldValue: no
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name  4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 4
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 4
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.par dep reside 4
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name  5
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 5
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 5
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 5
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 5
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.par dep reside 5
+FieldFlags: 0
+FieldValue: yes
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 6
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 6
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.par dep reside 6
+FieldFlags: 0
+FieldValue: no
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name  7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 7
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 7
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. par dep reside 7
+FieldFlags: 0
+FieldValue: yes
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name  8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 8
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 8
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. par  dep reside 8
+FieldFlags: 0
+FieldValue: no
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name  9
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 9
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 9
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 9
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 9
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. par  dep reside 9
+FieldFlags: 0
+FieldValue: yes
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.par dep name 10
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep dob 10
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.par dep age 10
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.par dep sex 10
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+FieldMaxLength: 1
+---
+FieldType: Text
+FieldName: sp.par dep relship 10
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp. par  dep reside 10
+FieldFlags: 0
+FieldValue: Off
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: sp.home type
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: flat
+FieldStateOption: house
+FieldStateOption: other
+---
+FieldType: Text
+FieldName: sp.home dtl
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.home room
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.home no
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 2
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 2
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 2
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ 2
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ 3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 4
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ  4
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 5
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 5
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 5
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ 5
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 6
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ 6
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 7
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ 7
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 8
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ 8
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell 9
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp. rel dwell dob 9
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.relship dwell age 9
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.relship dwell occ 9
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.home
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: being purch
+FieldStateOption: other
+FieldStateOption: owned
+FieldStateOption: rented
+---
+FieldType: Text
+FieldName: sp.home oth dtl
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.dewll paymt $
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.live m
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.reasons not living
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: sp.accom dtl
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: sp.aos oth
+FieldFlags: 0
+FieldValue: no
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: sp.dec
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: sp.part dec
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: m.name other fam
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.name other giv
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.sex
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: female
+FieldStateOption: male
+FieldStateOption: other
+---
+FieldType: Text
+FieldName: m.resi str
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.resi sub
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.resi cntry
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.resi hap
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.marital mar
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: m.marital eng
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: m.marital def
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: m.marital sep
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: m.marital div
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: m.marital wid
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Button
+FieldName: m.marital never mar
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: Yes
+---
+FieldType: Text
+FieldName: m.rel ap dtl
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.orphan
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: m.orphan par sex 1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: female
+FieldStateOption: male
+FieldStateOption: other
+---
+FieldType: Button
+FieldName: m.orph par stat 1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: dead
+FieldStateOption: incap
+FieldStateOption: unknown
+---
+FieldType: Text
+FieldName: m.orph par name 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.orphan par sex 2
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: female
+FieldStateOption: male
+FieldStateOption: other
+---
+FieldType: Button
+FieldName: m.orph par stat 2
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: dead
+FieldStateOption: incap
+FieldStateOption: unknown
+---
+FieldType: Button
+FieldName: m.dep
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: m.dep name 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.dep sex 1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: female
+FieldStateOption: male
+FieldStateOption: other
+---
+FieldType: Text
+FieldName: m.dep dob 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: m.dep resi cntry 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.dep citizen 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.dep rel 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.dep name 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.dep sex 2
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: female
+FieldStateOption: male
+FieldStateOption: other
+---
+FieldType: Text
+FieldName: m.dep dob 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: m.dep resi cntry 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.dep citizen 2
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.dep rel 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.dep name 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.dep sex 3
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: female
+FieldStateOption: male
+FieldStateOption: other
+---
+FieldType: Text
+FieldName: m.dep dob 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: m.dep resi cntry 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.dep citizen 3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.dep rel 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.orph par name 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.surrogacy
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: m.surrogate dob
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: m.surrogate name
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.surrogate citiz
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: m.surrogate country
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: m.artificial
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: m.artificial details
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: dob
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Button
+FieldName: as.partner
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: as.partner name
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.partner name giv
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: as.sex
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: female
+FieldStateOption: male
+FieldStateOption: other
+---
+FieldType: Text
+FieldName: as.dob
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.town ob
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.city ob
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: as.citz
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: birth
+FieldStateOption: grant
+FieldStateOption: nz cit
+FieldStateOption: perm res
+FieldStateOption: temp
+---
+FieldType: Text
+FieldName: as.doa
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.doa 2
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.citizen hold
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.resi length
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.name visa
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: as.part curr add
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: as.part curr add det
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part add str
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part add sub
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part add cntry
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part add pc
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part add corr str
+FieldFlags: 8388608
+FieldValue: thssi i
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part add corr sub
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part add corr cntry
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part add corr pc
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.oh cc
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: as.oh ac
+FieldFlags: 8388608
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: as.oh num
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 25
+---
+FieldType: Text
+FieldName: as.ah cc
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: as.ah ac
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: as.ah num
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 25
+---
+FieldType: Button
+FieldName: as.agree comm
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: as.email
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.nam emp 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.name emp from 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.name emp to 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.nam emp 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.name emp from 2
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.name emp to 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.nam emp 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.name emp from 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.name emp to 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Button
+FieldName: as.part inc
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: as.part inc type 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part inc from 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part inc to 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.part inc type 2
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part inc from 2
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.part inc to 2
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.part inc type 3
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.part inc from 3
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Text
+FieldName: as.part inc to 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 11
+---
+FieldType: Button
+FieldName: as.ever crime
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Button
+FieldName: as.ever charge
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: no
+FieldStateOption: yes
+---
+FieldType: Text
+FieldName: as.ever charge dtls
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 1
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 1
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr 1
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 2
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 2
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr 2
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 3
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 3
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr 3
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 4
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 4
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 4
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr 4
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 5
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 5
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 5
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr 5
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 6
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 6
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 6
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr 6
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 7
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 7
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 7
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr 7
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 8
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 8
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 8
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr8
+FieldFlags: 8392704
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry live 9
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: as.cntry dt fr 9
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry dt to 9
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: as.cntry addr9
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
