@@ -219,6 +219,8 @@ $input =
         'value'             => '23-Feb-2034',
         
     ],
+
+
      [
         'part'              => 'C',
         'question'          => '14. Please specify',
@@ -226,7 +228,1402 @@ $input =
         'value'             => 'Add details here',
         
     ],
+    
+      [
+        'part'              => 'F',
+        'question'          => '17. Are the child’s parents both either dead, of unknown whereabouts or permanently incapacitated?',
+        'key'               => 'm.orphan',
+        'value'             => 'no',
+        'remarks'           => 'off,yes,no'
+        
+    ],
+     [
+        'part'              => 'F',
+        'question'          => '17. Are the child’s parents both either dead, of unknown whereabouts or permanently incapacitated?  - Parent’s full name',
+        'key'               => 'm.orph par name 1',
+        'value'             => 'nothing to show',
+        
+        
+    ],
+      [
+        'part'              => 'F',
+        'question'          => '17. Are the child’s parents both either dead, of unknown whereabouts or permanently incapacitated?  - Sex',
+        'key'               => 'm.orphan par sex 1',
+        'value'             => 'male',
+        'remarks'           => 'Off,male,female,other'
+        
+        
+    ],
+    [
+        'part'              => 'F',
+        'question'          => '17. Are the child’s parents both either dead, of unknown whereabouts or permanently incapacitated?  - Sex',
+        'key'               => 'm.orph par stat 1',
+        'value'             => 'incap',
+        'remarks'           => 'Off,dead,incap,unknown'
+        
+        
+    ],
+     [
+        'part'              => 'F',
+        'question'          => '17. Are the child’s parents both either dead, of unknown whereabouts or permanently incapacitated?  - Sex',
+        'key'               => 'm.orphan par sex 2',
+        'value'             => 'male',
+        'remarks'           => 'Off,male,female,other'
+        
+        
+    ],
+     [
+        'part'              => 'F',
+        'question'          => '17. Are the child’s parents both either dead, of unknown whereabouts or permanently incapacitated?  - Sex',
+        'key'               => 'm.orph par stat 2',
+        'value'             => 'incap',
+        'remarks'           => 'Off,dead,incap,unknown'
+        
+        
+    ],
+[
+        'part'              => 'G',
+        'question'          => '18. Was the child born outside Australia under a surrogacy arrangement?  - Sex',
+        'key'               => 'm.surrogacy',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no'
+        
+        
+    ],
+    [
+        'part'              => 'G',
+        'question'          => '18. Was the child born outside Australia under a surrogacy arrangement?  - Surrogate’s full name',
+        'key'               => 'm.surrogate name',
+        'value'             => 'Khan',
+        
+        
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '18. Was the child born outside Australia under a surrogacy arrangement?  - Surrogate’s date of birth',
+        'key'               => 'm.surrogate dob',
+        'value'             => '13-feb-2010',
+        
+        
+        
+    ],
+    [
+        'part'              => 'G',
+        'question'          => '18. Was the child born outside Australia under a surrogacy arrangement?  - Surrogate’s country of citizenship',
+        'key'               => 'm.surrogate citiz',
+        'value'             => 'Australia',
+        
+        
+        
+    ],
+    [
+        'part'              => 'G',
+        'question'          => '18. Was the child born outside Australia under a surrogacy arrangement?  - Country where surrogacy agreement was signed',
+        'key'               => 'm.surrogate country',
+        'value'             => 'Australia',
+        
+        
+        
+    ],
+    [
+        'part'              => 'G',
+        'question'          => '19. Was the child conceived through an artificial conception procedure?',
+        'key'               => 'm.surrogate country',
+        'value'             => 'Australia',
+        
+        
+        
+    ],
+    [
+        'part'              => 'G',
+        'question'          => '19. Was the child conceived through an artificial conception procedure?',
+        'key'               => 'm.artificial',
+        'value'             => 'yes',
+        'remarks'          => 'Off,yes,no'
+        
+        
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '19. Was the child conceived through an artificial conception procedure?',
+        'key'               => 'm.artificial details',
+        'value'             => 'Place data here',
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -Full Name',
+        'key'               => 'sp.cust name 1',
+        'value'             => 'Zahid',
+        
+    ],
+    [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -Residential address',
+        'key'               => 'sp.cust resi str 1',
+        'value'             => 'Zahid',
+        
+    ],
 
+    [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -Residential address',
+        'key'               => 'sp.cust resi sub 1',
+        'value'             => 'Zahid',
+        
+    ],
+       [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -Residential address',
+        'key'               => 'sp.cust resi cntry 1',
+        'value'             => 'Zahid',
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
+        'key'               => 'sp.cust std 1',
+        'value'             => '545',
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
+        'key'               => 'sp.cust sn 1',
+        'value'             => '45445545',
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
+        'key'               => 'sp.cust pn 1',
+        'value'             => '544554',
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Relationship to the child',
+        'key'               => 'sp.cust rel 1',
+        'value'             => 'Cousin',
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Nature of the legal right',
+        'key'               => 'sp.cust name 2',
+        'value'             => 'Atif',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Full name',
+        'key'               => 'sp.cust resi str 2',
+        'value'             => 'Swat 1',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Residential address',
+        'key'               => 'sp.cust resi sub 2',
+        'value'             => 'Swat 2',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Residential address',
+        'key'               => 'sp.cust resi cntry 2',
+        'value'             => 'Swat 3',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Residential address',
+        'key'               => 'sp.cust legal 1',
+        'value'             => 'Nothing',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
+        'key'               => 'sp.cust legal 1',
+        'value'             => 'Nothing',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
+        'key'               => 'sp.cust legal 1',
+        'value'             => 'Nothing',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
+        'key'               => 'sp.cust legal 1',
+        'value'             => 'Nothing',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Relationship to the child',
+        'key'               => 'sp.cust legal 1',
+        'value'             => 'Nothing',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Relationship to the child',
+        'key'               => 'sp.cust legal 1',
+        'value'             => 'Nothing',
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -  Telephone number',
+        'key'               => 'sp.cust std 2',
+        'value'             => '444555',
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -  Telephone number',
+        'key'               => 'sp.cust sn 2',
+        'value'             => '54454',
+        
+    ],
+     [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -  Telephone number',
+        'key'               => 'sp.cust pn 2',
+        'value'             => '44545554455',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -  Telephone number',
+        'key'               => 'sp.cust rel 2',
+        'value'             => 'Guardian',
+        
+    ],
+      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? -  Telephone number',
+        'key'               => 'sp.cust right 2',
+        'value'             => 'cousin',
+        
+    ],
+     [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship?',
+        'key'               => 'm.dep',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship?',
+        'key'               => 'm.dep',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Full name',
+        'key'               => 'm.dep name 1',
+        'value'             => 'Zahid',
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Sex',
+        'key'               => 'm.dep sex 1',
+        'value'             => 'male',
+        'remarks'           => 'Off,male,female.other'
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Date of birth',
+        'key'               => 'm.dep dob 1',
+        'value'             => '1-Dec-2010',
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Country of current residence',
+        'key'               => 'm.dep resi cntry 1',
+        'value'             => 'khan 1',
+        
+        
+       
+        
+        
+        
+    ],
+
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Citizenship',
+        'key'               => 'm.dep citizen 1',
+        'value'             => 'khan 2',
+        
+        
+       
+        
+        
+        
+    ],
+
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Relationship to child',
+        'key'               => 'm.dep rel 1',
+        'value'             => 'khan 3',
+        
+        
+       
+        
+        
+        
+    ],
+
+
+      [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Full name',
+        'key'               => 'm.dep name 2',
+        'value'             => 'khan 10',
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Sex',
+        'key'               => 'm.dep sex 2',
+        'value'             => 'male',
+        'remarks'           => 'Off,male,female,other',
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Date of birth',
+        'key'               => 'm.dep dob 2',
+        'value'             => '30-mar-2014',
+        
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Country of current residence',
+        'key'               => 'm.dep resi cntry 2',
+        'value'             => 'test 2',
+      
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Citizenship',
+        'key'               => 'm.dep citizen 2',
+        'value'             => 'test 3',
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Relationship to child',
+        'key'               => 'm.dep rel 2',
+        'value'             => 'test 4',
+     
+        
+        
+        
+    ],
+        [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Full name',
+        'key'               => 'm.dep name 3',
+        'value'             => 'khan 5',
+        
+        
+       
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Sex',
+        'key'               => 'm.dep sex 3',
+        'value'             => 'male',
+        'remarks'           => 'Off,male,female,other',
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Date of birth',
+        'key'               => 'm.dep dob 3',
+        'value'             => '23-Feb-2015',
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Country of current residence',
+        'key'               => 'm.dep resi cntry 3',
+        'value'             => 'test 5',
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship? -Citizenship',
+        'key'               => 'm.dep citizen 3',
+        'value'             => 'test 6',
+        
+        
+        
+       
+        
+        
+        
+    ],
+   
+    [
+        'part'              => 'H',
+        'question'          => '21. Does the child have any members of the family unit who are included in this sponsorship?  Relationship to child',
+        'key'               => 'm.dep rel 3',
+        'value'             => 'test 7',
+        
+        
+        
+       
+        
+        
+        
+    ],
+      
+       [
+        'part'              => 'I',
+        'question'          => '22. Your current residential address',
+        'key'               => 'sp.resi str',
+        'value'             => 'test 7',
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '22. Your current residential address',
+        'key'               => 'sp.resi sub',
+        'value'             => 'test 7',
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '22. Your current residential address',
+        'key'               => 'sp.resi cntry',
+        'value'             => 'test 7',
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '22. Your current residential address',
+        'key'               => 'sp.resi hap',
+        'value'             => '4444',
+        
+        
+        
+       
+        
+        
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '23. Address for correspondence',
+        'key'               => 'sp.corresp str',
+        'value'             => 'test 9',
+        
+        
+        
+       
+        
+        
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '23. Your current residential address',
+        'key'               => 'sp.corresp sub',
+        'value'             => 'test 12',
+        
+        
+        
+       
+        
+        
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '23. Your current residential address',
+        'key'               => 'sp.corresp cntry',
+        'value'             => 'test 13',
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '23. Your current residential address',
+        'key'               => 'sp.corresp cntry',
+        'value'             => 'test 13',
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '23. Your current residential address',
+        'key'               => 'sp.corresp hap',
+        'value'             => '545454s',
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '24. Your telephone numbers - Office hours',
+        'key'               => 'sp.office std',
+        'value'             => '545454s',
+        
+        
+        
+       
+        
+        
+        
+    ],
+ [
+        'part'              => 'I',
+        'question'          => '24. Your telephone numbers - Office hours',
+        'key'               => 'sp.office sn',
+        'value'             => '545454s',
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '24. Your telephone numbers -Office hours',
+        'key'               => 'sp.office pn',
+        'value'             => '545454s',
+        
+        
+        
+       
+        
+        
+        
+    ],
+  [
+        'part'              => 'I',
+        'question'          => '24. Your telephone numbers -After hours',
+        'key'               => 'sp.after std',
+        'value'             => '545454s',
+        
+        
+        
+       
+        
+        
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '24. Your telephone numbers -After hours',
+        'key'               => 'sp.after sn',
+        'value'             => '545454s',
+        
+        
+        
+       
+        
+        
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '24. Your telephone numbers -After hours',
+        'key'               => 'sp.after pn',
+        'value'             => '545454s',
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '25. Do you agree to the Department communicating with you by email? Note: If consent to use email is not provided, delays will occur including notification of the outcome of this application',
+        'key'               => 'ap.help pay',
+        'value'             => 'yes',
+        'remarks'        => 'Off,yes,no'
+        
+        
+        
+       
+        
+        
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '25. Do you agree to the Department communicating with you by email? Note: If consent to use email is not provided, delays will occur including notification of the outcome of this application',
+        'key'               => 'ap.email',
+        'value'             => 'zahidkhan@gmail.com',
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital mar',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+[
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital eng',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital def',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital sep',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital div',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital wid',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital wid',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital wid',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '26. Relationship status',
+        'key'               => 'sp.marital never mar',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '27. What is your current employment status? -In paid employment',
+        'key'               => 'ap. empl other dtls',
+        'value'             => 'Nothing to show',
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+
+  
+    [
+        'part'              => 'I',
+        'question'          => '27. What is your current employment status? -Home duties',
+        'key'               => 'sp.unempl home',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+   [
+        'part'              => 'I',
+        'question'          => '27. What is your current employment status? -Home duties',
+        'key'               => 'sp.unempl seeking',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '27. What is your current employment status? -Home duties',
+        'key'               => 'sp.unempl retired',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '27. What is your current employment status? -Home duties',
+        'key'               => 'sp.unempl pension',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '27. What is your current employment status? -Home duties',
+        'key'               => 'sp.unempl student',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '27. What is your current employment status? -Home duties',
+        'key'               => 'sp.other',
+        'value'             => 'Yes',
+        'remarks'           => 'Off,Yes'
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+    
+      [
+        'part'              => 'I',
+        'question'          => '27. What is your current employment status? ',
+        'key'               => 'ap. empl other dtls',
+        'value'             => 'Nothing to show',
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '28. Is your paid employment full-time or part-time? -Full-time',
+        'key'               => 'sp.paid emp',
+        'value'             => 'full time',
+        'remakrs'          => 'Off,full time,half time',
+       
+        
+        
+        
+       
+        
+        
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '28. Is your paid employment full-time or part-time? -Part-time',
+        'key'               => 'sp.emp stat',
+        'value'             => 'Off',
+        'remakrs'          => 'Off,full time,half time',
+        
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '28. Is your paid employment full-time or part-time? -Number of hours worked per week',
+        'key'               => 'sp.paid emp hours',
+        'value'             => '44',
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '28. Is your paid employment full-time or part-time? -Number of hours worked per week - Reasons for not working full-time',
+        'key'               => 'ap. paid empl dtls',
+        'value'             => 'test 34',
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? ',
+        'key'               => 'sp.emp 2 yrs',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -Name of employer',
+        'key'               => 'sp.emp name 1',
+        'value'             => 'test 45',
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -From',
+        'key'               => 'sp.emp fr 1',
+        'value'             => '12-mar-2010',
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -to',
+        'key'               => 'sp.emp to 1',
+        'value'             => '12-mar-2013',
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -Your occupation',
+        'key'               => 'sp.emp ocp 1',
+        'value'             => 'Engineer',
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -Name of employer',
+        'key'               => 'sp.emp name 2',
+        'value'             => 'test 45',
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -From',
+        'key'               => 'sp.emp fr 2',
+        'value'             => '12-mar-2010',
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -to',
+        'key'               => 'sp.emp to 2',
+        'value'             => '12-mar-2013',
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -Your occupation',
+        'key'               => 'sp.emp ocp 2',
+        'value'             => 'Doctor',
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -Name of employer',
+        'key'               => 'sp.emp name 3',
+        'value'             => 'test 45',
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -From',
+        'key'               => 'sp.emp fr 3',
+        'value'             => '12-mar-2010',
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -to',
+        'key'               => 'sp.emp to 3',
+        'value'             => '12-mar-2013',
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -Your occupation',
+        'key'               => 'sp.emp ocp 3',
+        'value'             => 'Advocate',
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -Name of employer',
+        'key'               => 'sp.emp name 4',
+        'value'             => 'test 45',
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -From',
+        'key'               => 'sp.emp fr 4',
+        'value'             => '12-mar-2010',
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -to',
+        'key'               => 'sp.emp to 4',
+        'value'             => '12-mar-2013',
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '29. Have you been in paid employment at any time in the past 2 years? -Your occupation',
+        'key'               => 'sp.emp ocp 4',
+        'value'             => 'Businessman',
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years?',
+        'key'               => 'sp.benefit',
+        'value'             => 'yes',
+        'remarks'             => 'Off,yes,no',
+       
+       
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -Type of payment',
+        'key'               => 'sp.benefit dtl1',
+        'value'             => 'test 56',
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -From',
+        'key'               => 'sp.benefit fr 1',
+        'value'             => 'test 57',
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -to',
+        'key'               => 'sp.benefit to 1',
+        'value'             => 'test 58',
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -Type of payment',
+        'key'               => 'sp.benefit dtl2',
+        'value'             => 'test 56',
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -From',
+        'key'               => 'sp.benefit fr 2',
+        'value'             => 'test 57',
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -to',
+        'key'               => 'sp.benefit to 2',
+        'value'             => 'test 58',
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -Type of payment',
+        'key'               => 'sp.benefit dtl3',
+        'value'             => 'test 56',
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -From',
+        'key'               => 'sp.benefit fr 3',
+        'value'             => 'test 57',
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '30. Have you received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -to',
+        'key'               => 'sp.benefit to 3',
+        'value'             => 'test 58',
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '31. Are you currently receiving any other form of welfare benefit, pensionor allowance (including any benefits received from a country outside sAustralia)?',
+        'key'               => 'sp.benefit',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '31. Are you currently receiving any other form of welfare benefit, pensionor allowance (including any benefits received from a country outside sAustralia)?',
+        'key'               => 'sp.other ben details',
+        'value'             => 'benefit details',
+        
+    
+       
+       
+        
+    ],
+       
+    [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you?',
+        'key'               => 'sp.dependants',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name 1',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 1',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 1',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 1',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 1',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 1',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+    
 
 ];
 

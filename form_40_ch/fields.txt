@@ -254,6 +254,8 @@ FieldStateOption: yes
 FieldType: Button
 FieldName: ap.com receive
 FieldFlags: 0
+
+
 FieldJustification: Left
 FieldStateOption: Off
 FieldStateOption: ag exempt
@@ -896,6 +898,7 @@ FieldValue:
 FieldJustification: Center
 FieldMaxLength: 1
 ---
+
 FieldType: Text
 FieldName: sp.dep relship 1
 FieldFlags: 8388608
