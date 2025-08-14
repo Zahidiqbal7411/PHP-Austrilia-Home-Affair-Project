@@ -387,11 +387,18 @@ $input =
      [
         'part'              => 'G',
         'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
-        'key'               => 'sp.cust std 1',
+        'key'               => 'sp.cust resi hap 1',
         'value'             => '545',
         
     ],
      [
+        'part'              => 'G',
+        'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
+        'key'               => 'sp.cust std 1',
+        'value'             => '45445545',
+        
+    ],
+    [
         'part'              => 'G',
         'question'          => '20. Do you have the sole legal right to determine where the child shall live or to permanently remove the child from their home country? - Telephone number',
         'key'               => 'sp.cust sn 1',
@@ -1590,7 +1597,8 @@ $input =
         'part'              => 'I',
         'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
         'key'               => 'sp.dep sex 1',
-        'value'             => 'khan',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
         
         
     
@@ -1623,8 +1631,3842 @@ $input =
        
         
     ],
-    
 
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  2',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 2',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 2',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 2',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 2',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 2',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  3',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 3',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 3',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex3',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship3',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 3',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  4',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 4',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 4',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 4',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship4',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 4',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  5',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 5',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 5',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 5',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship5',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 5',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  4',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 4',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 4',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 4',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 4',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 4',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  5',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 5',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 5',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 5',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 5',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 5',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name 6',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 6',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 6',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 6',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 6',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp.dep reside 6',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  7',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 7',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 7',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 7',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 7',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 7',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  8',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 8',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 8',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 8',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 8',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 8',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name  9',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 9',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 9',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 9',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 9',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 9',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relative’s full name (FAMILY name in CAPITALS) ',
+        'key'               => 'sp.dep name 10',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Date of birth ',
+        'key'               => 'sp.dep dob 10',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Age ',
+        'key'               => 'sp. dep age 10',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Sex * M / F / X ',
+        'key'               => 'sp.dep sex 10',
+        'value'             => 'male',
+        'remarks'           => 'male,female,other',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Relationship to you(eg. yourchild, father, sister, aunt, cousin)',
+        'key'               => 'sp.dep relship 10',
+        'value'             => 'khan',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Do you have any other children or relatives (in and outside of Australia) who are dependent on you? -Are theyresiding with or Age you? ',
+        'key'               => 'sp. dep reside 10',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '32. Are you sponsoring a child under 18 years of age?',
+        'key'               => 'sp.spon under',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '33. Are you sponsoring a child under 18 years of age?',
+        'key'               => 'sp.have you ever',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '33. Are you sponsoring a child under 18 years of age?',
+        'key'               => 'sp.have you ever charge',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '34. Are you sponsoring a child under 18 years of age?',
+        'key'               => 'sp.have you ever details',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 1',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 1',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 1',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr 1',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 2',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 2',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 2',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr 2',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 3',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 3',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 3',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr 3',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+     
+     
+     [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 4',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 4',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 4',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr 4',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+     
+    [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 5',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 5',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 5',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr 5',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+     
+    [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 6',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 6',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 6',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr 6',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+     
+    [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 7',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 7',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 7',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr 7',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 8',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 8',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 8',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr8',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+      [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Country',
+        'key'               => 'sp.cntry live 9',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt fr 9',
+        'value'             => '10-feb-2019',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? -Dates lived there',
+        'key'               => 'sp.cntry dt to 9',
+        'value'             => '19-feb-2023',
+       
+        
+        
+    
+       
+       
+        
+    ],
+        [
+        'part'              => 'I',
+        'question'          => '35. In which countries have you lived cumulatively for 12 months or more during the last 10 years? - Last permanent address in that country',
+        'key'               => 'sp.cntry addr9',
+        'value'             => 'khan 124',
+       
+        
+        
+    
+       
+       
+        
+    ],
+       [
+        'part'              => 'I',
+        'question'          => '36. Are you an eligible New Zealand citizen?',
+        'key'               => 'sp.nz cit',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+        
+    
+       
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '37. Have you ever: in addition to any crime or offence disclosed in response to Question 34 on page 10, been convicted of a crime or offence in any country (including any conviction which is now removed from official records)?',
+        'key'               => 'ap.ch crime',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: In addition to any crime or offence disclosed in response to Question 34 on page 10, been charged with any offence that is currently  awaiting legal action?',
+        'key'               => 'ap.ch offence',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: been acquitted of any criminal offence or other offence on the grounds of mental illness,  insanity or unsoundness of mind?',
+        'key'               => 'ap.ch acq',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+     [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: been removed or deported from any country  (including Australia)?',
+        'key'               => 'ap.ch dep',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: left any country to avoid being removed or deported?',
+        'key'               => 'ap.ch left',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: been excluded from or asked to leave any country (including Australia)?',
+        'key'               => 'ap.ch exc',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: committed, or been involved in, the commission of war crimes or crimes against humanity or human rights?',
+        'key'               => 'ap.ch war',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: been involved in any activities that would  represent a risk to Australian national security?',
+        'key'               => 'ap.ch sec',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: had any outstanding debts to the Australian Government or any public authority in  Australia?',
+        'key'               => 'ap.ch debt',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+    [
+        'part'              => 'I',
+        'question'          => '37.been involved in any activity, or been convicted of any offence, relating to the illegal movement of people to any country (including Australia)?',
+        'key'               => 'ap.ch smugg',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+       [
+        'part'              => 'I',
+        'question'          => '37.served in a military force or state  sponsored/private militia, undergone any  military/paramilitary training, or been trained in  weapons/explosives use (however described)?',
+        'key'               => 'ap.ch milit',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+       
+        
+    ],
+    
+      [
+        'part'              => 'I',
+        'question'          => '37.Have you ever: If you answered ‘Yes’ to any of these questions, you must give ALL relevant details. If the matter relates to a criminal conviction, please give the nature of the offence, full details of sentence and dates of any  period of imprisonment or other detention.',
+        'key'               => 'ap.ch dtl',
+        'value'             => 'nothing to show',
+        
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '38.Are you currently in a partner relationship (married or in a de facto partner relationship)?',
+        'key'               => 'as.partner',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '39.Your partner’s full name (as shown in passport or travel document) -Family name',
+        'key'               => 'as.partner name',
+        'value'             => 'test 56',
+        
+        
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '39.Your partner’s full name (as shown in passport or travel document) -Given names',
+        'key'               => 'as.partner name giv',
+        'value'             => 'test 57',
+        
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '40.Sex',
+        'key'               => 'as.sex',
+        'value'             => 'male',
+        'remarks'           => 'Off,male.female,other',
+        
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '41.Date of birth',
+        'key'               => 'as.dob',
+        'value'             => '23-mar-2018',
+        
+        
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '42.Place of birth -Town or city',
+        'key'               => 'as.town ob',
+        'value'             => 'swat',
+        
+        
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '42.Place of birth -Country',
+        'key'               => 'as.city ob',
+        'value'             => 'swat',
+        
+        
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '43.What is your partner’s citizenship/residence status in Australia?  (Tick one only) -Australian citizen by birth or Australian citizen by grant',
+        'key'               => 'as.citz',
+        'value'             => 'birth',
+        'remarks'           => 'Off,birth,grant,nz cit,perm res,temp ',
+        
+        
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '43.What is your partner’s citizenship/residence status in Australia?  (Tick one only) -Date of arrival in Australia',
+        'key'               => 'as.doa',
+        'value'             => 'test 45',
+        
+        
+        
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '43.What is your partner’s citizenship/residence status in Australia?  (Tick one only) -Date of arrival in Australia',
+        'key'               => 'as.doa 2',
+        'value'             => 'test 50',
+        
+        
+        
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '43. What is your partner’s citizenship/residence status in Australia?  (Tick one only) -Which citizenships does your partner hold?',
+        'key'               => 'as.citizen hold',
+        'value'             => 'test 80',
+        
+        
+        
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '43. What is your partner’s citizenship/residence status in Australia?  (Tick one only) -Which citizenships does your partner hold?',
+        'key'               => 'as.resi length',
+        'value'             => 'test 84',
+        
+        
+        
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '43. What is your partner’s citizenship/residence status in Australia?  (Tick one only) -Which citizenships does your partner hold?',
+        'key'               => 'as.name visa',
+        'value'             => 'test 84',
+        
+        
+        
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '44. s your partner’s current residential address different to the address you have stated at Question 22?',
+        'key'               => 'as.part curr add',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+        
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '44. Is your partner’s current residential address different to the address you have stated at Question 22?',
+        'key'               => 'as.part curr add',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+        
+        
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '45. Is your partner’s current residential address different to the address you have stated at Question 22? -Give details of why you are living apart',
+        'key'               => 'as.part curr add det',
+        'value'             => 'here to show data',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '45. Your partner’s current residential address',
+        'key'               => 'as.part add str',
+        'value'             => 'here to show data',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '45. Your partner’s current residential address',
+        'key'               => 'as.part add sub',
+        'value'             => 'here to show data',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '45.Your partner’s current residential address',
+        'key'               => 'as.part add cntry',
+        'value'             => 'here to show data',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '45.Your partner’s current residential address -POSTCODE',
+        'key'               => 'as.part add pc',
+        'value'             => '44555',
+       
+       
+        
+    ],
+
+      [
+        'part'              => 'J',
+        'question'          => '46. Your partner’s address for correspondence  (If the same as their residential address, write ‘AS ABOVE’)',
+        'key'               => 'as.part add corr str',
+        'value'             => 'here to show data',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '46. Your partner’s current residential address',
+        'key'               => 'as.part add corr sub',
+        'value'             => 'here to show data',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '46.Your partner’s current residential address',
+        'key'               => 'as.part add corr cntry',
+        'value'             => 'here to show data',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '46.Your partner’s current residential address -POSTCODE',
+        'key'               => 'as.part add corr pc',
+        'value'             => '44555',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '47.Your partner’s telephone numbers -Office hours',
+        'key'               => 'as.oh cc',
+        'value'             => '444',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '47.Your partner’s telephone numbers -Office hours',
+        'key'               => 'as.oh ac',
+        'value'             => '444',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '47.Your partner’s telephone numbers -Office hours',
+        'key'               => 'as.oh num',
+        'value'             => '444',
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '47.Your partner’s telephone numbers -After hours',
+        'key'               => 'as.ah cc',
+        'value'             => '444',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '47.Your partner’s telephone numbers -After hours',
+        'key'               => 'as.ah ac',
+        'value'             => '444',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '47.Your partner’s telephone numbers -After hours',
+        'key'               => 'as.ah num',
+        'value'             => '444',
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '48.Does your partner agree to the Department communicating with them by email?',
+        'key'               => 'as.agree comm',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no',
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '48.Does your partner agree to the Department communicating with them by email? -Your partner’s email address',
+        'key'               => 'as.email',
+        'value'             => 'd@gmial.com',
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -Name of employer',
+        'key'               => 'as.nam emp 1',
+        'value'             => 'test 90',
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -From',
+        'key'               => 'as.name emp from 1',
+        'value'             => '11-mar-2020',
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -to',
+        'key'               => 'as.name emp to 1',
+        'value'             => '22-mar-2020',
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -Name of employer',
+        'key'               => 'as.nam emp 2',
+        'value'             => 'test 90',
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -From',
+        'key'               => 'as.name emp from 2',
+        'value'             => '11-mar-2020',
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -to',
+        'key'               => 'as.name emp to 2',
+        'value'             => '22-mar-2020',
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -Name of employer',
+        'key'               => 'as.nam emp 3',
+        'value'             => 'test 90',
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -From',
+        'key'               => 'as.name emp from 3',
+        'value'             => '22-mar-2020',
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '49.If you are normally dependent on your partner’s income, give details of your partner’s employment history for the last 2 years. -to',
+        'key'               => 'as.name emp to 3',
+        'value'             => '12-mar-2020',
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years?',
+        'key'               => 'as.part inc',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no',
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -Type of payment',
+        'key'               => 'as.part inc type 1',
+        'value'             => 'test 60',
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -From',
+        'key'               => 'as.part inc from 1',
+        'value'             => '12-mar-2020',
+       
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -to',
+        'key'               => 'as.part inc to 1',
+        'value'             => '22-mar-2020',
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -Type of payment',
+        'key'               => 'as.part inc type 2',
+        'value'             => 'test 60',
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -From',
+        'key'               => 'as.part inc from 2',
+        'value'             => '12-mar-2020',
+       
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -to',
+        'key'               => 'as.part inc to 2',
+        'value'             => '22-mar-2020',
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -Type of payment',
+        'key'               => 'as.part inc type 3',
+        'value'             => 'test 60',
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -From',
+        'key'               => 'as.part inc from 3',
+        'value'             => '12-mar-2020',
+       
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '50.If you are normally dependent on your partner’s income, has your partner received Newstart Allowance, Parenting Payment, Youth Allowance, Widow Allowance or Special Benefit during the last 2 years? -to',
+        'key'               => 'as.part inc to 3',
+        'value'             => '22-mar-2020',
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them?',
+        'key'               => 'sp.par depend',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name 1',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 1',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 1',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 1',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 1',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp.par dep reside 1',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name  2',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 2',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 2',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 2',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 2',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp.par dep reside 2',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name  3',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 3',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 3',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex3',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship3',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp.par dep reside 3',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name  4',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 4',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 4',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 4',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 4',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp.par dep reside 4',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name  5',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 5',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 5',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 5',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 5',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp.par dep reside 5',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name 6',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 6',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 6',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 6',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 6',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp.par dep reside 6',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+       [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name  7',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 7',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 7',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 7',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 7',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp. par dep reside 7',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name  8',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 8',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 8',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 8',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 8',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp.par dep reside 8',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name  9',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 9',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 9',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 9',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 9',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp. par  dep reside 9',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+     
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS)',
+        'key'               => 'sp.par dep name 10',
+        'value'             => 'test 34',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) -Date of birth',
+        'key'               => 'sp.par dep dob 10',
+        'value'             => '23-mar-2012',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Age',
+        'key'               => 'sp.par dep age 10',
+        'value'             => '32',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Sex * M / F / X',
+        'key'               => 'sp.par dep sex 10',
+        'value'             => 'male',
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Relationship to you (eg. your child, father, sister, aunt, cousin)',
+        'key'               => 'sp.par dep relship 10',
+        'value'             => 'cousin',
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '51.Does your partner have any children or relatives (in and outside of Australia) who are dependent on them? Relative’s full name  (FAMILY name in CAPITALS) - Are they residing with  you?',
+        'key'               => 'sp. par  dep reside 10',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes,no'
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '52.Has your partner ever:specifically, been convicted of a crime or offence in any country (including any convictionwhich is now removed from official records), relating to persons under 18 years of age,including but not limited to: child abuse, child sex, endangering a child, indecent dealings with a child, or possession of child pornography?',
+        'key'               => 'as.ever crime',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes.no'
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '52.Has your partner ever:specifically, been convicted of a crime or offence in any country (including any convictionwhich is now removed from official records), relating to persons under 18 years of age,including but not limited to: child abuse, child sex, endangering a child, indecent dealings with a child, or possession of child pornography?',
+        'key'               => 'as.ever charge',
+        'value'             => 'no',
+        'remarks'           => 'Off,yes.no'
+        
+        
+        
+       
+       
+        
+    ],
+    [
+        'part'              => 'J',
+        'question'          => '52.Has your partner ever:specifically, been convicted of a crime or offence in any country (including any conviction which is now removed from official records), relating to persons under 18 years of age,including but not limited to: child abuse, child sex, endangering a child, indecent dealings with a child, or possession of child pornography? If you answered ‘Yes’ to either of these questions, you must give ALL relevant details. If the matter relates to a criminal conviction, please give the nature of the offence, full details of sentence and dates of any period of imprisonment or other detention',
+        'key'               => 'as.ever charge dtls',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 1',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 1',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 1',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr 1',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ],
+     
+
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 2',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 2',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 2',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr 2',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ],
+     
+    [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 3',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 3',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 3',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr 3',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ], 
+    [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 4',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 4',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 4',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr 4',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ], 
+    [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 5',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 5',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 5',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr 5',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ], 
+ [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 6',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 6',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 6',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr 6',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ], 
+    [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 7',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 7',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 7',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr 7',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ], 
+[
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 8',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 8',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 8',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr8',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ], 
+    [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Country',
+        'key'               => 'as.cntry live 9',
+        'value'             => 'test 56',
+      
+        
+        
+        
+       
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -From',
+        'key'               => 'as.cntry dt fr 9',
+        'value'             => '12-mar-2013',
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Dates lived there -to',
+        'key'               => 'as.cntry dt to 9',
+        'value'             => '23-mar-2019',
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'J',
+        'question'          => '53.In which countries has your partner lived cumulatively for 12 months or more during the last 10 years? -Last permanent address in that country',
+        'key'               => 'as.cntry addr9',
+        'value'             => 'test 56',
+      
+        
+       
+        
+    ], 
+    [
+        'part'              => 'K',
+        'question'          => '54.Type of dwelling',
+        'key'               => 'sp.home type',
+        'value'             => 'house',
+        'remarks'           =>'house,flat,other'
+      
+        
+       
+        
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '54.Type of dwelling -Specify',
+        'key'               => 'sp.home dtl',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'K',
+        'question'          => '55.How many bedrooms does the dwelling have?',
+        'key'               => 'sp.home room',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'K',
+        'question'          => '56.How many people live in the dwelling?',
+        'key'               => 'sp.home no',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 1',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 1',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 1',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ 1',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 2',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 2',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 2',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ 2',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 3',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 3',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 3',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ 3',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 4',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 4',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 4',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ  4',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 5',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 5',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 5',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ 5',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 6',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 6',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 6',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ 6',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 7',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 7',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 7',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ 7',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 8',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 8',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 8',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ 8',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Separately list the relationship of each person  in your dwelling (eg. child, father, sister, aunt, cousin)',
+        'key'               => 'sp.relship dwell 9',
+        'value'             => 'test 70',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Date of birth',
+        'key'               => 'sp. rel dwell dob 9',
+        'value'             => '12-mar-2012',
+        
+      
+        
+       
+        
+    ],
+      [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Age',
+        'key'               => 'sp.relship dwell age 9',
+        'value'             => '25',
+        
+      
+        
+       
+        
+    ],
+       [
+        'part'              => 'K',
+        'question'          => '57.What is the relationship of these people to you? -Occupation (eg. high school student, university student, retired, Date of birth or Age part-time waitress, unemployed)',
+        'key'               => 'sp.relship dwell occ 9',
+        'value'             => 'test 67',
+        
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'K',
+        'question'          => '58.Is the dwelling:',
+        'key'               => 'sp.home',
+        'value'             => 'owned',
+        'remarks'           => 'being purch,owned,rented,other'
+        
+      
+        
+       
+        
+    ],
+     [
+        'part'              => 'K',
+        'question'          => '58.Is the dwelling: -Specify',
+        'key'               => 'sp.home oth dtl',
+        'value'             => 'test 67',
+        
+        
+       
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '59.Weekly dwelling payment (eg. rent, mortgage) ',
+        'key'               => 'sp.dewll paymt $',
+        'value'             => '333',
+        
+        
+       
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '60. Will the child you are sponsoring be living with you  in the same dwelling? ',
+        'key'               => 'sp.live m',
+        'value'             => 'yes',
+        'remarks'          => 'Off,yes,no'
+        
+        
+       
+    ],
+    [
+        'part'              => 'K',
+        'question'          => '61. Provide reason(s) why the child you are sponsoring will not be living with you in the same dwelling ',
+        'key'               => 'sp.reasons not living',
+        'value'             => 'test 40',
+        
+        
+        
+       
+    ],
+     [
+        'part'              => 'K',
+        'question'          => '62. What accommodation do you propose for the child  you are sponsoring? ',
+        'key'               => 'sp.accom dtl',
+        'value'             => 'test 45',
+        
+        
+        
+       
+    ],
+    [
+        'part'              => 'L',
+        'question'          => '63. Have you or your partner lodged any other  sponsorships/nominations or signed an Assurance of Support? ',
+        'key'               => 'ap.ch milit',
+        'value'             => 'test 45',
+        
+        
+        
+       
+    ],
+    [
+        'part'              => 'M',
+        'question'          => '64. Did you receive assistance in completing this form? ',
+        'key'               => 'ap.help',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+        
+        
+        
+       
+    ],
+      [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Please give details of the person who assisted you - Title ',
+        'key'               => 'ap.help title',
+        'value'             => 'mr',
+        'remarks'           => 'Off,mr,ms,miss,mrs'
+        
+        
+        
+       
+    ],
+    [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Family name',
+        'key'               => 'ap.help name fam',
+        'value'             => 'test 45',
+       
+        
+        
+        
+       
+    ],
+     [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Given names',
+        'key'               => 'ap.help name giv',
+        'value'             => 'test 56',
+       
+        
+        
+        
+       
+    ],
+     [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Address',
+        'key'               => 'ap.help resi str',
+        'value'             => 'test 20',
+       
+        
+        
+        
+       
+    ],
+    [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Address',
+        'key'               => 'ap.help resi sub',
+        'value'             => 'test 30',
+       
+        
+        
+        
+       
+    ],
+    
+    [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Address',
+        'key'               => 'ap.help resi cntry',
+        'value'             => 'test 40',
+       
+        
+        
+        
+       
+    ],
+    [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Address',
+        'key'               => 'ap.help resi hap',
+        'value'             => '334',
+       
+        
+        
+        
+       
+    ],
+    [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Office hour',
+        'key'               => 'ap.help office cc',
+        'value'             => '334',
+       
+        
+        
+        
+       
+    ],
+     [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Office hour',
+        'key'               => 'ap.help office ac',
+        'value'             => '334',
+       
+        
+        
+        
+       
+    ],
+     [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Office hour',
+        'key'               => 'ap.help office pn',
+        'value'             => '334',
+       
+        
+        
+        
+       
+    ],
+     [
+        'part'              => 'M',
+        'question'          => '64.  Did you receive assistance in completing this form? -Mobile/cell',
+        'key'               => 'ap.help mob',
+        'value'             => '3344454',
+       
+        
+        
+        
+       
+    ],
+      [
+        'part'              => 'M',
+        'question'          => '65.  Is the person a registered migration agent, Australian legal practitioner  or an exempt person?',
+        'key'               => 'ap.help mg reg',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+       
+        
+        
+        
+       
+    ],
+    [
+        'part'              => 'M',
+        'question'          => '66.  Did you pay the person and/or give a gift for this assistance?',
+        'key'               => 'ap.help pay',
+        'value'             => 'yes',
+        'remarks'           => 'Off,yes,no'
+       
+        
+        
+        
+       
+    ],
+    [
+        'part'              => 'M',
+        'question'          => '67. All written communications about this application should be sent to: (Tick one box only)',
+        'key'               => 'ap.com receive',
+        'value'             => 'ag exempt',
+        'remarks'           => 'ag exempt,auth rec,legal,mg,self'
+        
+       
+        
+        
+        
+       
+    ],
+     [
+        'part'              => 'O',
+        'question'          => '68. Undertaking',
+        'key'               => 'sp.dec',
+        'value'             => '23-mar-2023',
+      
+        
+       
+        
+        
+        
+       
+    ],
+     [
+        'part'              => 'O',
+        'question'          => '69. I acknowledge the Department may inform the migration applicant,and any non-migrating person who can lawfully determine wherethe applicant may live, about the convictions or charges it becomesaware of through the response to Question 52, other information Imay provide or liaison with relevant Commonwealth, state or territory agencies',
+        'key'               => 'sp.part dec',
+        'value'             => '23-mar-2023',
+      
+        
+       
+        
+        
+        
+       
+    ],
+    
+    
 ];
 
 
